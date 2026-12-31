@@ -32,6 +32,7 @@
 | TrainerHub | `com.swissystem.trainerhub` | `apps[0].sha256Fingerprint` | ממתינה — אין AAB/Play App Signing עדיין |
 | MelodyMath | `com.swissystem.melodymath` | `apps[1].sha256Fingerprint` | ממתינה — יש AAB חתום מקומית; הטביעה שתיכנס היא של Play App Signing אחרי ההפעלה ב־Console, לא של ה־keystore המקומי (alias ‏`melodymath`) |
 | ShirAmiram | `com.swissystem.shiramiram` | `apps[2].sha256Fingerprint` | ממתינה — **שם החבילה מוצע, לא מאושר**: נגזר מהמוסכמה `com.swissystem.*`; אבירן מאשר אותו כשייצור את האפליקציה ב־Play. אם ייבחר שם אחר, מעדכנים את הרשומה הזו ואת `twa-manifest.json` בריפו ShirAmiram לפני כל בנייה |
+| ScoutAI | `com.swissystem.scoutai` | `apps[3].sha256Fingerprint` | ממתינה — **שם החבילה מוצע, לא מאושר**: נגזר מהמוסכמה `com.swissystem.*`; המניפסט נמצא ב־`android/twa-manifest.json` בריפו ScoutAI. אבירן מאשר אותו כשייצור את האפליקציה ב־Play |
 
 שם החבילה של MelodyMath נקבע מהקוד שלו: `android/twa-manifest.json` בריפו MelodyMath, שדה `packageId`.
 
